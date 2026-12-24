@@ -73,4 +73,4 @@ cd Water-Gallon
 
 ---
 
-Built by [Mohamed Gado](https://mohamedgado.com)
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/water-gallon))
